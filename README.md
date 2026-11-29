@@ -35,7 +35,7 @@
 | **[SoftwaredeGestaoCostura](https://github.com/joaople/SoftwaredeGestaoCostura)** | Software de gestão para o ramo de costura | Vite, Node.js |
 | **Catálogo de Filmes** | Catálogo com dados dinâmicos via API do TMDB | React, TypeScript |
 
-> 💡 Em breve: mais projetos, incluindo um CRM.
+> 💡 Em breve: mais projetos.
 
 ---
 
