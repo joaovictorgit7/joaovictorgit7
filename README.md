@@ -40,15 +40,6 @@
 
 ---
 
-## 📈 Estatísticas do GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=joaople&show_icons=true&theme=default&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaople&layout=compact&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
----
-
 ## 📫 Vamos conversar?
 
 <p align="left">
