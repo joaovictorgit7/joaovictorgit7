@@ -13,7 +13,6 @@
 - 🌱 Atualmente estudando **Java**, **JavaScript/TypeScript**, **React**
 - 🛠️ Desenvolvendo, em grupo, um software para uma empresa real em um **projeto de extensão** da faculdade
 - 🤝 Gosto de trabalhar em equipe, organizar processos e resolver problemas na prática
-- 📍 Teresina, Piauí
 
 ---
 
