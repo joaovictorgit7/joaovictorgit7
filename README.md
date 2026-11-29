@@ -39,7 +39,7 @@
 
 ---
 
-## 📫 Entrar em Contato
+## 📫 Contato
 
 <p align="left">
   <a href="mailto:alveslimavictor4@gmail.com">
