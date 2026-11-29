@@ -36,14 +36,14 @@
 | **[SoftwaredeGestaoCostura](https://github.com/joaople/SoftwaredeGestaoCostura)** | Software de gestão para o ramo de costura | Vite, Node.js |
 | **Catálogo de Filmes** | Catálogo com dados dinâmicos via API do TMDB | React, TypeScript |
 
-> 💡 Em breve: mais projetos full stack, incluindo um CRM.
+> 💡 Em breve: mais projetos, incluindo um CRM.
 
 ---
 
 ## 📫 Vamos conversar?
 
 <p align="left">
-  <a href="mailto:SEU-EMAIL@exemplo.com">
+  <a href="mailto:alveslimavictor4@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
