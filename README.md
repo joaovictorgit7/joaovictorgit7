@@ -33,6 +33,7 @@
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | **[SoftwaredeGestaoCostura](https://github.com/joaople/SoftwaredeGestaoCostura)** | Software de gestão para o ramo de costura | TypeScript, React, Supabase |
+|**Catálogo de Filmes** | Catálogo com dados dinâmicos via API do TMDB | React, TypeScript|
 
 💡 Em breve mais projetos.
 
