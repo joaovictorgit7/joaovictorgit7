@@ -32,10 +32,10 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| **[SoftwaredeGestaoCostura](https://github.com/joaople/SoftwaredeGestaoCostura)** | Software de gestão para o ramo de costura | Vite, Node.js |
+| **[SoftwaredeGestaoCostura](https://github.com/joaople/SoftwaredeGestaoCostura)** | Software de gestão para o ramo de costura | TypeScript, React, Supabase |
 | **Catálogo de Filmes** | Catálogo com dados dinâmicos via API do TMDB | React, TypeScript |
 
-> 💡 Em breve: mais projetos.
+> 💡 Em breve mais projetos.
 
 ---
 
@@ -48,5 +48,5 @@
 </p>
 
 <p align="center">
-  <sub>Obrigado por passar por aqui! ⭐</sub>
+  <sub>Obrigado por passar por aqui!</sub>
 </p>
